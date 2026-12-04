@@ -1,3 +1,5 @@
+🇬🇧 [English version](README.en.md)
+
 # Bonjour, je suis Yazid 👋
 
 🚀 Data Scientist / ML Engineer : je conçois des solutions de **machine learning** et d'**IA générative** (agents LLM, RAG) jusqu'à leur **mise en production**.
